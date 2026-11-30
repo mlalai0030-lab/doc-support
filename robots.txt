@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mlalai0030-lab.github.io/doc-support/sitemap.xml
